@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ─────────────────────────────────────────────────── strana A: psát ┐"
+"│  průvodce · low tide   poloha                                                │"
+"│  Nech postup hrát, broukej si k němu a posouvej ho výš nebo níž, dokud se    │"
+"│  ti nezpívá pohodlně.                                                        │"
+"│                                                                              │"
+"│  o 2 kroky níž                                                               │"
+"│  posun · tónina G moll                                                       │"
+"│                                                                              │"
+"│  Gm ─ Eb ─ Bb ─ F                                                            │"
+"│                                                                              │"
+"│  + výš · - níž · space smyčka · → tady se mi zpívá dobře                     │"
+"│  podle tvého rozsahu (E3 až F#4) se hodí o 2 níž; rozhoduje ale tvoje ucho   │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  krok 2 z 8     → dál    ← zpět    x přeskočit    esc ukončit    ? nápověda    "

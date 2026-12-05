@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ─────────────────────────────────────────────────── strana A: psát ┐"
+"│  smysly   bez mazání · zbývá 10:00                                           │"
+"│  Object: a seashell on a windowsill. Write about it through your senses:     │"
+"│  what you see, hear, smell, taste and touch. Stay with the object, don't     │"
+"│  explain it.                                                                 │"
+"│  ──────────────────────────────────────────────────────────────────────────  │"
+"│  the cup is coldd                                                            │"
+"│  rim like a quiet moon                                                       │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab strana B    esc konec hry                                                 "

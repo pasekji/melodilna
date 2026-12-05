@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ─────────────────────────────────────────────────── strana A: psát ┐"
+"│  obal · 0 písní                                                              │"
+"│  zatím prázdno · p tě provede první písní, n založí prázdnou                 │"
+"│                                                                              │"
+"│      ◎ ════════════════════════════════════════ ◎                            │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│  dokončené skici 0 · rytmus jedna týdně · tento týden 0 z 1                  │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab strana B    n nová píseň    p průvodce    d dílna textu    ? nápověda     "

@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ─────────────────────────────────────────────────── strana A: psát ┐"
+"│  01 grey morning                 melancholická     střední          4 doby   │"
+"│     [rozestavěno]                nálada · A moll   tempo · 92 BPM   takt     │"
+"│                                                                              │"
+"│ ── sloka 1 ──                                  forma                         │"
+"│ [Am]Grey morning [F]light on the [C]kitchen [G   sloka 1       1×            │"
+"│ ── refrén ──                                     refrén        1×            │"
+"│ [Am]Paper [F]boats on the sink                                               │"
+"│                                                postup sekce                  │"
+"│                                                Am ─ F ─ C ─ G                │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab strana B    ctrl+g vložit akord    esc hotovo                             "

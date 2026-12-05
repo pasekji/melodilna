@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ───────────────────────────────────────────────── strana B: cvičit ┐"
+"│  1 smyčka   2 akordy   3 ozvěna   4 pedál                                    │"
+"│                                                                              │"
+"│  ○ OFF   f šlápne na pedál                                                   │"
+"│                                                                              │"
+"│  [ ] vysílačka          CB rádio        ‹ čistá       ›   ▮▮▮▮▮▯▯▯▯▯         │"
+"│  [ ] zkreslení          distortion      ‹ špína       ›   ▮▮▮▮▮▯▯▯▯▯         │"
+"│  [ ] kruhová modulace   ring modulator  ‹ nízko       ›   ▮▮▮▮▮▯▯▯▯▯         │"
+"│  [ ] pulzování          tremolo         ‹ pomalu      ›   ▮▮▮▮▮▯▯▯▯▯         │"
+"│  [ ] točící se repro    Leslie          ‹ pomalu      ›   ▮▮▮▮▮▯▯▯▯▯         │"
+"│  [ ] zdvojení           ADT             ‹ těsné       ›   ▮▮▮▮▮▯▯▯▯▯         │"
+"│  [ ] echo               delay           ‹ krátké      ›   ▮▮▮▮▮▯▯▯▯▯         │"
+"│  [x] dozvuk             reverb          ‹ sál         ›   ▮▮▮▮▯▯▯▯▯▯         │"
+"│                                                                              │"
+"│      hlasitost pedálu                                     ▮▮▮▮▮▮▮▯▯▯         │"
+"│  [ ] suchý hlas taky z Melodílny                                             │"
+"│                                                                              │"
+"│  Beatles: ozvěnová komora Studia 2 v Abbey Road                              │"
+"│  Suchý hlas jde rovnou ze zvukovky (knob Mix), Melodílna přidává jen efekty. │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab strana A    f pedál    enter efekt    ← → druh    + - kolik    ? nápověda "

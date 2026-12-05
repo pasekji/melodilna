@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ───────────────────────────────────────────────── strana B: cvičit ┐"
+"│  1 smyčka   2 akordy   3 ozvěna   4 pedál                                    │"
+"│  ozvěna        volná                    rozsah zatím neznám                  │"
+"│  hra           přísnost · ±50 centů     výchozí rozsah · G3 až E4            │"
+"│                                                                              │"
+"│  ozvěna        Zazní řada tónů a ty ji zazpíváš zpátky.                      │"
+"│  výtah         Zazní tón, dostaneš se k němu a dvě sekundy ho držíš.         │"
+"│  najdi tón     Tón zazní jednou a ztichne, najdeš ho broukáním.              │"
+"│  střídačka     Dva tóny se střídají čím dál rychleji a ty je zpíváš po nich. │"
+"│                                                                              │"
+"│  nástroj vždy nejdřív zahraje a pak poslouchá, sluchátka nejsou potřeba      │"
+"│  kolo má 10 úloh · tóny jsou jen z tvého rozsahu                             │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab strana A    enter začít kolo    j k hra    s přísnost    ? nápověda       "

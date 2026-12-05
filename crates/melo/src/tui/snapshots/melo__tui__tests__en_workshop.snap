@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: screen
+---
+"┌ MELODÍLNA ──────────────────────────────────────────────────── side A: write ┐"
+"│  lyrics workshop   10-minute game · deleting allowed                         │"
+"│                                                                              │"
+"│  senses                    A random object and five senses: see, hear, feel. │"
+"│  a letter you won't send   A letter to someone you will never send it to.    │"
+"│  ten titles                Ten song titles in a row, no judging.             │"
+"│                                                                              │"
+"│  prompts are in English · your own packs go in the hry/ folder               │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   tape stopped   counter 000   ◄◄  ▶  ■ STOP                          │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab side B    enter start    m no deleting    + - minutes    ? help           "

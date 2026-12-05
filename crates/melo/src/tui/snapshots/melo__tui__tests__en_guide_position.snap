@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: screen
+---
+"┌ MELODÍLNA ──────────────────────────────────────────────────── side A: write ┐"
+"│  guide · paper boats   position                                              │"
+"│  Let the progression play, hum along and move it up or down until singing    │"
+"│  feels comfortable.                                                          │"
+"│                                                                              │"
+"│  starting position                                                           │"
+"│  shift · key A minor                                                         │"
+"│                                                                              │"
+"│  Am ─ F ─ C ─ G                                                              │"
+"│                                                                              │"
+"│  + up · - down · space loop · → this feels good to sing                      │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   tape stopped   counter 000   ◄◄  ▶  ■ STOP                          │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  step 2 of 8     → next    ← back    x skip    esc quit    ? help              "

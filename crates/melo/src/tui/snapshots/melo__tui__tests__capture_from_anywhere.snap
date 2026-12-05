@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ───────────────────────────────────────────────── strana B: cvičit ┐"
+"│  1 smyčka   2 akordy   3 ozvěna   4 pedál      postup 1 z 10                 │"
+"│                                                                              │"
+"│  melancholická     střední         4 doby   1 takt      kytara     zapnutý   │"
+"│  nálada · A moll   tempo · 92 BPM  takt     akord trvá  nástroj    metronom  │"
+"│                                                                              │"
+"│  Am ─ F ─ C ─ G                                                              │"
+"│                                                                              │"
+"│        Am     F     C     G                                                  │"
+"│  e|───┌ poznámka na obal ────────────────────────────────────────────┐       │"
+"│  B|───│salt on the window                                            │       │"
+"│  G|───│                                                              │       │"
+"│  D|───│ typ  řádek  název  téma    ↑↓ typ  enter uložit  esc zpět    │       │"
+"│  A|───│                                                              │       │"
+"│  E|───└──────────────────────────────────────────────────────────────┘       │"
+"│  Tesklivá, ale na konci kruhu prosvítá naděje.                               │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab strana A    2 akordy    space hrát    ← → nálada    ? nápověda            "

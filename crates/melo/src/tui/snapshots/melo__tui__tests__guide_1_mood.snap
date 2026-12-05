@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ─────────────────────────────────────────────────── strana A: psát ┐"
+"│  průvodce · paper boats   nálada                                             │"
+"│  Pusť si tři nálady a vyber tu, která sedí k tomu, o čem chceš zpívat.       │"
+"│                                                                              │"
+"│                                                                              │"
+"│   melancholická                                                              │"
+"│    nálada · A moll · Am ─ F ─ C ─ G                                          │"
+"│    Tesklivá, ale na konci kruhu prosvítá naděje.                             │"
+"│                                                                              │"
+"│   otevřená                                                                   │"
+"│    nálada · C dur · C ─ G ─ Am ─ F                                           │"
+"│    Široká a jasná, jako výhled z kopce.                                      │"
+"│                                                                              │"
+"│   temná                                                                      │"
+"│    nálada · A moll · Am ─ G ─ F ─ E                                          │"
+"│    Schází dolů po schodech a na konci zůstane napětí.                        │"
+"│                                                                              │"
+"│  space pustí vybranou · → vybere a jde dál                                   │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  krok 1 z 8     → dál    x přeskočit    esc ukončit    ? nápověda              "

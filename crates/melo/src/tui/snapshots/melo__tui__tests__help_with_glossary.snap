@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ─────────────────────────────────────────────────── strana A: psát ┐"
+"│  obal · 3 písně                                                              │"
+"│ ┌ nápověda ────────────────────────────────────────────────────────────────┐ │"
+"│ │ tab       strana B                 r         projít poznámky             │ │"
+"│ │ n         nová píseň               ctrl+o, z poznámka na obal            │ │"
+"│ │ p         průvodce                 f         pedál zapnout a vypnout     │ │"
+"│ │ d         dílna textu              0         přetočit na začátek         │ │"
+"│ │ enter     otevřít                  j k, ↑ ↓  pohyb                       │ │"
+"│ │ space     hrát                     q         konec                       │ │"
+"│ │ s         stav                                                           │ │"
+"│ │                                                                          │ │"
+"│ │ pojmy   enter přehraje ukázku   l English                                │ │"
+"│ │ akord                                                                    │ │"
+"│ │ hmat                                                                     │ │"
+"│ │ tabulatura                                                               │ │"
+"│ │ pražec                                                                   │ │"
+"│ │ barré                                                                    │ │"
+"│ │ tabulatura Zápis hmatu: šest linek jsou struny (nahoře tenká e), číslo   │ │"
+"│ │ je pražec, x se nehraje.                                                 │ │"
+"│ │ zvuk: bez zvuku: test                                                    │ │"
+"├─│ první píseň krok za krokem: p na obalu, návod v docs/navod.md            │─┤"
+"│ └──────────────────────────────────────────────────────────────────────────┘ │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab strana B    n nová píseň    p průvodce    d dílna textu    ? nápověda     "

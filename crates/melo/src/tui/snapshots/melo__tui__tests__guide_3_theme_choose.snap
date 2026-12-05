@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ─────────────────────────────────────────────────── strana A: psát ┐"
+"│  průvodce · paper boats   téma                                               │"
+"│  Deset minut piš bez přemýšlení, pak označ čtyři nejsilnější řádky.          │"
+"│                                                                              │"
+"│                                                                              │"
+"│  enter začne hru · j k jiná hra                                              │"
+"│  dílna textu   hra na 10 min · mazání povolené                               │"
+"│                                                                              │"
+"│  smysly                    Náhodný předmět a pět smyslů: co vidíš, slyšíš, cí│"
+"│  dopis, který neodešleš    Dopis někomu, komu ho nikdy nepošleš.             │"
+"│  deset názvů               Deset názvů písní za sebou, bez hodnocení.        │"
+"│                                                                              │"
+"│  zadání jsou anglicky · vlastní balíčky patří do složky hry/                 │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  krok 3 z 8     → dál    ← zpět    x přeskočit    esc ukončit    ? nápověda    "

@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: screen
+---
+"┌ MELODÍLNA ───────────────────────────────────────────────── side B: practice ┐"
+"│  1 loop   2 chords   3 echo   4 pedal      progression 1 of 10               │"
+"│                                                                              │"
+"│  melancholic       medium          4 beats  1 bar       guitar     on        │"
+"│  mood · A minor    tempo · 92 BPM  bar      chord lasts instrument metronome │"
+"│                                                                              │"
+"│  Am ─ F ─ C ─ G                                                              │"
+"│                                                                              │"
+"│        Am     F     C     G                                                  │"
+"│  e|────0──────1─────0─────3────                                              │"
+"│  B|────1──────1─────1─────0────                                              │"
+"│  G|────2──────2─────0─────0────                                              │"
+"│  D|────2──────3─────2─────0────                                              │"
+"│  A|────0──────3─────3─────2────                                              │"
+"│  E|────x──────1─────x─────3────                                              │"
+"│  Wistful, but hope shines through at the end of the circle.                  │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   tape stopped   counter 000   ◄◄  ▶  ■ STOP                          │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab side A    2 chords    space play    ← → mood    t tap tempo    ? help     "

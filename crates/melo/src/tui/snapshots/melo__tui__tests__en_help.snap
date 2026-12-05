@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: screen
+---
+"┌ MELODÍLNA ───────────────────────────────────────────────── side B: practice ┐"
+"│  1 loop   2 chords   3 echo   4 pedal                                        │"
+"│ ┌ help ────────────────────────────────────────────────────────────────────┐ │"
+"│ │ tab       side A                   ctrl+o, z note for the cover          │ │"
+"│ │ 1         loop                     f         pedal on and off            │ │"
+"│ │ space     play                     0         rewind to the start         │ │"
+"│ │ p         for a song               j k, ↑ ↓  move                        │ │"
+"│ │ + -       capo                     q         quit                        │ │"
+"│ │                                                                          │ │"
+"│ │ terms   enter plays a demo   l čeština                                   │ │"
+"│ │ chord                                                                    │ │"
+"│ │ shape                                                                    │ │"
+"│ │ tab                                                                      │ │"
+"│ │ fret                                                                     │ │"
+"│ │ barre                                                                    │ │"
+"│ │ progression                                                              │ │"
+"│ │ mood                                                                     │ │"
+"│ │ chord Several notes played at once; on guitar it is one shape across the │ │"
+"│ │ strings.                                                                 │ │"
+"│ │ sound: no sound: test                                                    │ │"
+"├─│ first song step by step: p on the cover, guide in docs/guide.md          │─┤"
+"│ └──────────────────────────────────────────────────────────────────────────┘ │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab side A    1 loop    space play    p for a song    + - capo    ? help      "

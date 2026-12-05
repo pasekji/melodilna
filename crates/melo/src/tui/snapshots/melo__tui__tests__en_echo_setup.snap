@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: screen
+---
+"┌ MELODÍLNA ───────────────────────────────────────────────── side B: practice ┐"
+"│  1 loop   2 chords   3 echo   4 pedal                                        │"
+"│  echo          loose                    your comfortable range: medium       │"
+"│  game          strictness · ±50 cents   range · E3 to F#4                    │"
+"│                                                                              │"
+"│  echo          A row of notes plays and you sing it back.                    │"
+"│  lift          A note plays, you get to it and hold it for two seconds.      │"
+"│  find the note A note plays once and goes quiet; you find it by humming.     │"
+"│  seesaw        Two notes take turns, faster and faster; sing after them.     │"
+"│                                                                              │"
+"│  the tool always plays first and listens after, no headphones needed         │"
+"│  a round has 10 tasks · notes come only from your range                      │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   tape stopped   counter 000   ◄◄  ▶  ■ STOP                          │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab side A    enter start a round    j k game    s strictness    ? help       "

@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ───────────────────────────────────────────────── strana B: cvičit ┐"
+"│  1 smyčka   2 akordy   3 ozvěna   4 pedál                                    │"
+"│  výtah         volná                    tvůj pohodlný rozsah: střední        │"
+"│  hra           přísnost · ±50 centů     rozsah · E3 až F#4                   │"
+"│                                                                              │"
+"│  úloha 1 z 10      série 0                                                   │"
+"│  dostaň se k tónu a drž ho                                                   │"
+"│                                                                              │"
+"│  nízko ────────●─══════════┼══════════────────── vysoko                      │"
+"│                                                                              │"
+"│  nízko                                                                       │"
+"│  -59 centů · drženo 0.0 s                                                    │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 001   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab strana A    enter dál    space znovu    x přeskočit    ? nápověda         "

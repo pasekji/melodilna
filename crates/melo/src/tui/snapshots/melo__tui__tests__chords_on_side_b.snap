@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ───────────────────────────────────────────────── strana B: cvičit ┐"
+"│  1 smyčka   2 akordy   3 ozvěna   4 pedál                                    │"
+"│  slovník akordů · od nejlehčích                                              │"
+"│                                                                              │"
+"│  Em      lehký               Em                                              │"
+"│  Em7     lehký         e|────0─────                                          │"
+"│  Asus2   lehký         B|────0─────                                          │"
+"│  Am      lehký         G|────0─────                                          │"
+"│  E       lehký         D|────2─────                                          │"
+"│  A       lehký         A|────2─────                                          │"
+"│  D       lehký         E|────0─────                                          │"
+"│  Dm      lehký                                                               │"
+"│  Am7     lehký         lehký                                                 │"
+"│  E7      lehký         hmat                                                  │"
+"│  A7      lehký                                                               │"
+"│  Cmaj7   lehký         bez kapodastru                                        │"
+"│  Asus4   lehký                                                               │"
+"│  Dsus2   lehký                                                               │"
+"│  Dsus4   lehký                                                               │"
+"│  Esus4   lehký                                                               │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab strana A    1 smyčka    space zahrát    p k písni    ? nápověda           "

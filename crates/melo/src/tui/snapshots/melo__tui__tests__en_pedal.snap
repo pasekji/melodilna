@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: screen
+---
+"┌ MELODÍLNA ───────────────────────────────────────────────── side B: practice ┐"
+"│  1 loop   2 chords   3 echo   4 pedal                                        │"
+"│                                                                              │"
+"│  ○ OFF   f steps on the pedal                                                │"
+"│                                                                              │"
+"│  [ ] radio              CB radio        ‹ clean       ›   ▮▮▮▮▮▯▯▯▯▯         │"
+"│  [ ] distortion                         ‹ grit        ›   ▮▮▮▮▮▯▯▯▯▯         │"
+"│  [ ] ring modulation    ring modulator  ‹ low         ›   ▮▮▮▮▮▯▯▯▯▯         │"
+"│  [ ] pulsing            tremolo         ‹ slow        ›   ▮▮▮▮▮▯▯▯▯▯         │"
+"│  [ ] rotating speaker   Leslie          ‹ slow        ›   ▮▮▮▮▮▯▯▯▯▯         │"
+"│  [ ] double             ADT             ‹ tight       ›   ▮▮▮▮▮▯▯▯▯▯         │"
+"│  [ ] tape echo          delay           ‹ short       ›   ▮▮▮▮▮▯▯▯▯▯         │"
+"│  [x] reverb                             ‹ hall        ›   ▮▮▮▮▯▯▯▯▯▯         │"
+"│                                                                              │"
+"│      pedal level                                          ▮▮▮▮▮▮▮▯▯▯         │"
+"│  [ ] dry voice from Melodílna too                                            │"
+"│                                                                              │"
+"│  The Beatles: the Studio Two echo chamber at Abbey Road                      │"
+"│  The dry voice comes from the sound card (Mix knob); Melodílna adds effects. │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   tape stopped   counter 000   ◄◄  ▶  ■ STOP                          │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab side A    f pedal    enter effect    ← → variant    + - amount    ? help  "

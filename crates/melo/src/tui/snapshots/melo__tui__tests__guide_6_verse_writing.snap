@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ─────────────────────────────────────────────────── strana A: psát ┐"
+"│  průvodce · paper boats   sloka                                              │"
+"│  Dopiš čtyři řádky sloky, klidně ze zbylých označených, a pak je zpívej nad  │"
+"│  smyčkou jako refrén.                                                        │"
+"│                                                                              │"
+"│  a key with no door                          zbylé označené řádky            │"
+"│  late again                                  a key with no door              │"
+"│  the kettle sings                            late again                      │"
+"│  nobody calls                                v vezme řádek do sloky          │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  krok 6 z 8     esc hotovo                                                     "

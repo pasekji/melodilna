@@ -1,0 +1,39 @@
+[package]
+name = "melo"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "A home four-track tape deck in your terminal: write songs, practise voice and guitar."
+readme = "../../README.md"
+keywords = ["songwriting", "music", "tui", "guitar", "singing"]
+categories = ["command-line-utilities", "multimedia::audio"]
+
+[[bin]]
+name = "melo"
+path = "src/main.rs"
+
+[features]
+default = ["device"]
+# Audio devices through cpal (ALSA on Linux, CoreAudio on macOS).
+device = ["dep:cpal"]
+# Optional native PipeWire backend on Linux instead of ALSA (needs libpipewire-0.3-dev and clang).
+pipewire = ["device", "cpal/pipewire"]
+
+[dependencies]
+melodilna-core = { path = "../melodilna-core" }
+anyhow.workspace = true
+clap.workspace = true
+ratatui.workspace = true
+ratatui-textarea.workspace = true
+chrono.workspace = true
+unicode-width.workspace = true
+rtrb.workspace = true
+fastrand.workspace = true
+cpal = { workspace = true, optional = true }
+
+[dev-dependencies]
+insta.workspace = true
+tempfile.workspace = true

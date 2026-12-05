@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ─────────────────────────────────────────────────── strana A: psát ┐"
+"│  průvodce · paper boats   melodie refrénu                                    │"
+"│  Zpívej refrén nad smyčkou, dokud se melodie neusadí, a nahraj si ji         │"
+"│  diktafonem v telefonu, protože tady se zatím nenahrává.                     │"
+"│                                                                              │"
+"│                                                                              │"
+"│                              SALT ON THE WINDOW                              │"
+"│                                                                              │"
+"│                            PAPER BOATS ON THE SINK                           │"
+"│                                                                              │"
+"│                                D ─ A ─ Bm ─ G                                │"
+"│                                                                              │"
+"│                             space smyčka · → dál                             │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  krok 5 z 8     → dál    ← zpět    x přeskočit    esc ukončit    ? nápověda    "

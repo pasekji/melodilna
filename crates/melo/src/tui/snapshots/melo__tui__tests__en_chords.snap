@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: screen
+---
+"┌ MELODÍLNA ───────────────────────────────────────────────── side B: practice ┐"
+"│  1 loop   2 chords   3 echo   4 pedal                                        │"
+"│  chord dictionary · easiest first                                            │"
+"│                                                                              │"
+"│  Em      easy                Em                                              │"
+"│  Em7     easy          e|────0─────                                          │"
+"│  Asus2   easy          B|────0─────                                          │"
+"│  Am      easy          G|────0─────                                          │"
+"│  E       easy          D|────2─────                                          │"
+"│  A       easy          A|────2─────                                          │"
+"│  D       easy          E|────0─────                                          │"
+"│  Dm      easy                                                                │"
+"│  Am7     easy          easy                                                  │"
+"│  E7      easy          shape                                                 │"
+"│  A7      easy                                                                │"
+"│  Cmaj7   easy          no capo                                               │"
+"│  Asus4   easy                                                                │"
+"│  Dsus2   easy                                                                │"
+"│  Dsus4   easy                                                                │"
+"│  Esus4   easy                                                                │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   tape stopped   counter 000   ◄◄  ▶  ■ STOP                          │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab side A    1 loop    space play    p for a song    + - capo    ? help      "

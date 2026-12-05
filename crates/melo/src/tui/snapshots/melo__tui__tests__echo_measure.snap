@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ───────────────────────────────────────────────── strana B: cvičit ┐"
+"│  1 smyčka   2 akordy   3 ozvěna   4 pedál                                    │"
+"│  ozvěna        volná                    rozsah zatím neznám                  │"
+"│  hra           přísnost · ±50 centů     výchozí rozsah · G3 až E4            │"
+"│                                                                              │"
+"│  měření rozsahu · 1 ze 2                                                     │"
+"│  Zazpívej nejnižší tón, který pohodlně udržíš, na „a“ nebo brumendo.         │"
+"│                                                                              │"
+"│  enter: čtyři sekundy poslouchám · x: přeskočit a vzít opatrný rozsah        │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab strana A    enter poslouchej    x přeskočit    esc zpět    ? nápověda     "

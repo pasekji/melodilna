@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: screen
+---
+"┌ MELODÍLNA ──────────────────────────────────────────────────── side A: write ┐"
+"│  note review · 2 notes                                                       │"
+"│  assign each to a song, or discard it                                        │"
+"│                                                                              │"
+"│  2026-10-02 09:15  line   the kettle sings before i do                       │"
+"│  2026-10-09 21:40  title  paper boats                                        │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   tape stopped   counter 000   ◄◄  ▶  ■ STOP                          │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab side B    enter assign to a song    x discard    esc cover    ? help      "

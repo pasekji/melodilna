@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ───────────────────────────────────────────────── strana B: cvičit ┐"
+"│  1 smyčka   2 akordy   3 ozvěna   4 pedál                                    │"
+"│  akordy k písni 01 grey morning · A moll                                     │"
+"│                                                                              │"
+"│  Em      lehký               Gm                                              │"
+"│  Am      lehký         e|────3─────                                          │"
+"│  Dm      lehký         B|────3─────                                          │"
+"│  E       lehký         G|────3─────                                          │"
+"│  C       střední       D|────5─────                                          │"
+"│  G       střední       A|────5─────                                          │"
+"│  F       těžký         E|────3─────                                          │"
+"│                                                                              │"
+"│                        těžký  · barré                                        │"
+"│                        hmat                                                  │"
+"│                                                                              │"
+"│                        kapodastr na 2. pražci                                │"
+"│                        hraješ Gm, zní to jako Am                             │"
+"│                        pražce v tabulatuře se počítají od kapodastru         │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab strana A    1 smyčka    space zahrát    p slovník    ? nápověda           "

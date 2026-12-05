@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: render(&mut app)
+---
+"┌ MELODÍLNA ─────────────────────────────────────────────────── strana A: psát ┐"
+"│  01 grey morning                 melancholická     střední          4 doby   │"
+"│     [rozestavěno]                nálada · A moll   tempo · 92 BPM   takt     │"
+"│                                                                              │"
+"│  [sloka 1]                                     forma                         │"
+"│  Am           F            C       G             sloka 1       1×            │"
+"│  Grey morning light on the kitchen wall          refrén        1×            │"
+"│                                                                              │"
+"│  [refrén]                                      postup sekce                  │"
+"│  Am    F                                       Am ─ F ─ C ─ G                │"
+"│  Paper boats on the sink                                                     │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   páska stojí   počítadlo 000   ◄◄  ▶  ■ STOP                         │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab strana B    e psát    space hrát    p postup    + - výš níž    ? nápověda "

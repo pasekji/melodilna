@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: screen
+---
+"┌ MELODÍLNA ──────────────────────────────────────────────────── side A: write ┐"
+"│  guide · paper boats   mood                                                  │"
+"│  Play three moods and pick the one that fits what you want to sing about.    │"
+"│                                                                              │"
+"│                                                                              │"
+"│   melancholic                                                                │"
+"│    mood · A minor · Am ─ F ─ C ─ G                                           │"
+"│    Wistful, but hope shines through at the end of the circle.                │"
+"│                                                                              │"
+"│   open                                                                       │"
+"│    mood · C major · C ─ G ─ Am ─ F                                           │"
+"│    Wide and bright, like the view from a hill.                               │"
+"│                                                                              │"
+"│   dark                                                                       │"
+"│    mood · A minor · Am ─ G ─ F ─ E                                           │"
+"│    Walks down the stairs and leaves tension at the end.                      │"
+"│                                                                              │"
+"│  space plays the selected one · → chooses and goes on                        │"
+"│                                                                              │"
+"│                                                                              │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   tape stopped   counter 000   ◄◄  ▶  ■ STOP                          │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  step 1 of 8     → next    x skip    esc quit    ? help                        "

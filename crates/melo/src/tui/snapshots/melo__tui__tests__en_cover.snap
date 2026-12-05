@@ -1,0 +1,28 @@
+---
+source: crates/melo/src/tui/tests.rs
+expression: screen
+---
+"┌ MELODÍLNA ──────────────────────────────────────────────────── side A: write ┐"
+"│  cover · 3 songs                                                             │"
+"│  01 grey morning             [in progress]                                   │"
+"│  02 static                   [sketch]                                        │"
+"│  03 no title yet             [sketch]                                        │"
+"│                                                                              │"
+"│      ◎ ════════════════════════════════════════ ◎                            │"
+"│                                                                              │"
+"│  Am ─ F ─ C ─ G        melancholic         medium                            │"
+"│                        mood · A minor      tempo · 92 BPM                    │"
+"│  next step: fill in the empty sections                                       │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│                                                                              │"
+"│  finished sketches 1 · rhythm one a week · this week 1 of 1                  │"
+"│  2 notes on the cover to review · time for the weekly review                 │"
+"├──────────────────────────────────────────────────────────────────────────────┤"
+"│  ○ REC   tape stopped   counter 000   ◄◄  ▶  ■ STOP                          │"
+"└──────────────────────────────────────────────────────────────────────────────┘"
+"  tab side B    n new song    p guide    d lyrics workshop    ? help            "
